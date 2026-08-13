@@ -1,0 +1,23 @@
+
+html, body{
+    height: 100%;
+    background-color: gold;
+}
+h1{
+    color: green;
+}
+h2{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+p{
+    font-size:20px ;
+    background-color: yellow;
+}
+img{
+    width: 300px;
+}
+.parr{
+    color: blue;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
